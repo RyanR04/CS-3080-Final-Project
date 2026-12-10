@@ -25,8 +25,9 @@ This weather app is a python desktop application built with tkinter and using da
 ### Instalation Requirements
 1. Must clone this repository. 
 2. Install all required libraries including pillow.
-3. Make sure to create own API_File and put key on first line.
-4.Run Application
+3. Make sure to create own API_File and put key on first line. Please git ignore it for safety or put in .env file for better security
+4. Run Application
+
 
 ### How to Use
 1. Enter a city name and click search
